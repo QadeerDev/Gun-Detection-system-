@@ -1,5 +1,5 @@
 # 🔫 Gun Detection in Surveillance Footage
-### Day 4 of 7 — Computer Vision Portfolio | Muhammad Qadeer
+### Day 4 of 7 Computer Vision Portfolio | Muhammad Qadeer
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-purple)
@@ -71,32 +71,6 @@ cls: 0.3             # lower cls loss for single-class task
 
 ---
 
-## Project Structure
-
-```
-gun-detection-surveillance/
-├── train.ipynb              # Full Kaggle training notebook
-├── gun_detect.py            # Local inference script
-├── dataset/
-│   ├── train/images/
-│   ├── train/labels/
-│   ├── valid/images/
-│   ├── valid/labels/
-│   ├── test/images/
-│   └── test/labels/
-├── weapon_data.yaml         # Dataset config
-├── runs/
-│   └── weapon_yolov8m/
-│       └── weights/
-│           ├── best.pt
-│           └── last.pt
-└── exported/
-    ├── gun_yolov8m.pt
-    └── gun_yolov8m.onnx
-```
-
----
-
 ## Quickstart
 
 ### Install
@@ -106,22 +80,22 @@ pip install ultralytics yt-dlp opencv-python
 
 ### Run on a local video
 ```bash
-python gun_detect.py --video surveillance.mp4 --model best.pt
+python tools\main.py --video surveillance.mp4 --model best.pt
 ```
 
 ### Download from YouTube and detect
 ```bash
-python gun_detect.py --url "https://youtube.com/watch?v=XXX" --model best.pt
+python tools\main.py --url "https://youtube.com/watch?v=XXX" --model best.pt
 ```
 
 ### Download only (no inference)
 ```bash
-python gun_detect.py --url "https://youtube.com/watch?v=XXX" --download-only
+python tools\main.py --url "https://youtube.com/watch?v=XXX" --download-only
 ```
 
 ### All options
 ```bash
-python gun_detect.py \
+python tools\main.py \
   --url "https://youtube.com/watch?v=XXX" \
   --model best.pt \
   --quality 720 \        # 360 | 480 | 720 | 1080 | best
@@ -176,22 +150,10 @@ The training notebook exports both:
 
 ---
 
-## Series
-
-| Day | Project | Repo |
-|-----|---------|------|
-| 1 | Fire & Smoke Detection (YOLO11m) | [link](#) |
-| 2 | Cardiometabolic Health Dashboard (Power BI) | [link](#) |
-| 3 | Face Mask Detection (MobileNetV2) | [link](#) |
-| **4** | **Gun Detection in Surveillance (YOLOv8m + ByteTrack)** | **← you are here** |
-| 5 | Coming soon | — |
-
----
 
 ## Author
 
 **Muhammad Qadeer**  
-AI Lab Instructor & Computer Vision Research Assistant — GIFT University  
-IEEE papers under review in Healthcare AI and Computer Vision
+Computer Vision Enginneer & Data Scientist
 
-[GitHub](https://github.com/QadeerDev) · [LinkedIn](https://linkedin.com/in/muhammad-qadeer) · [Fiverr](#)
+[GitHub](https://github.com/QadeerDev) · [LinkedIn](https://linkedin.com/in/muhammad-qadeer) ·
